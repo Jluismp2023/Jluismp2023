@@ -21,6 +21,7 @@ Aplicaciones Android para vías y obra civil, y para el día a día. Funcionan s
 | EscanerYa | Escanea documentos a PDF y saca copia de cédula en una hoja A4 | [Google Play](https://play.google.com/store/apps/details?id=com.jluismp.escanerya) |
 | FotoAquí | Fotos con fecha, ubicación GPS, dirección y mapa en el sello | [Google Play](https://play.google.com/store/apps/details?id=com.jluismp.fotoaqui) |
 | Aegis Secure Pro | Llamadas, contactos e historial. Identifica números y bloquea spam | [Google Play](https://play.google.com/store/apps/details?id=com.aegis.securepro.gsm) |
+| SintonYa | Radios en vivo de Ecuador y otros ocho países. Versión de prueba | [Descargar](https://jluismp2023.github.io/sintonya/) |
 
 **Reproductores de TV** (se descargan desde su página; no incluyen canales ni contenido)
 
